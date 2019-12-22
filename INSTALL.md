@@ -16,10 +16,35 @@ mkdir symka
 3.  Переходим в папку symka и клонируем репозиторий
 
 ```console
+cd symka
+git clone git@github.com:symkaphp/core.git
+```
+
+4. Добавляем бандл в автозагрузку
+
+```json
+...
+"autoload": {
+        "psr-4": {
+            "App\\": "src/",
+            "Symka\\Core\\": "symka/core/src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "App\\Tests\\": "tests/",
+            "Symka\\Tests\\": "symka/core/tests/"
+        }
+    },
+...
+```
+5. Запусаем композер для инициализации автозагрузки бандла
+
+```console
 composer install
 ```
 
-4. Добавляем бандл в проект. Добавляем в файл config/bundles.php
+6. Добавляем бандл в проект. Добавляем в файл config/bundles.php
 
 ```php
 
@@ -30,13 +55,13 @@ return [
 ];
 
 ```
-5.  Для того, чтобы работали наши шаблоны, устанавливаем бандл templating
+7.  Для того, чтобы работали наши шаблоны, устанавливаем бандл templating
 
 ```console
 composer require symfony/templating
 ```
 
-6. Добавляем поддержку этого шаблонизатора в проект, редактируем файл config/packages/framework.yaml
+8. Добавляем поддержку этого шаблонизатора в проект, редактируем файл config/packages/framework.yaml
 
 ```yml
 framework:
@@ -45,7 +70,7 @@ framework:
         engine: ['twig']
 ```
 
-7.  Запускаем сервер
+9.  Запускаем сервер
 
 ```console
 symfony server:start
