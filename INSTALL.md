@@ -1,4 +1,4 @@
-# INSTALL to v1.0.0
+# INSTALL to v1.0.0 [INSTALL CHENGE_LOG](https://github.com/symkaphp/core/wiki/INSTALL_CHANGE_LOG)
 
 ## Начало работы с существующим бандлом.
 1. Создаем веб-приложение symfony 4.4.* ([установка symfony](https://symfony.com/doc/4.4/setup.html))
@@ -69,8 +69,14 @@ framework:
   templating:
         engine: ['twig']
 ```
+9.  Добавляем роуты бандла. Создаем фаил config/routes/symka_core.yaml c таким содержимым:
 
-9.  Запускаем сервер
+```yaml
+symka_core:
+  resource: "@SymkaCoreBundle/Resource/config/routes/all.xml"
+```
+
+10.  Запускаем сервер
 
 ```console
 symfony server:start
