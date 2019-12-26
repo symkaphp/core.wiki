@@ -83,11 +83,13 @@ symka_core:
 13. Смотрим на значение переменной APP_ENV оно должно быть dev, Находим переменную DATABASE_URL и указываем параметры своей локальной базы
 14. Если база еще не созана - запускаем команду
 
-15. [Добавляем поддержку фикстур](https://symfony.com/doc/master/bundles/DoctrineFixturesBundle/index.html) 
-
 ```console
 php bin/console doctrine:database:create
 ```
+
+15. [Добавляем поддержку фикстур](https://symfony.com/doc/master/bundles/DoctrineFixturesBundle/index.html) 
+
+16. [Добавляем поддержку форм](https://symfony.com/doc/4.0/forms.html#creating-form-classes)
 
 Запускаем сервер
 
