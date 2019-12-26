@@ -76,8 +76,9 @@ framework:
 symka_core:
   resource: "@SymkaCoreBundle/Resource/config/routes/all.xml"
 ```
+10. [Добавить и настроить бандл миграций доктрины](https://symfony.com/doc/master/bundles/DoctrineMigrationsBundle/index.html)
 
-10.  Запускаем сервер
+Запускаем сервер
 
 ```console
 symfony server:start
