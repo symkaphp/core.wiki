@@ -1,4 +1,4 @@
-# INSTALL to v1.2.0 
+# INSTALL to v1.3.0 
 [INSTALL CHENGE_LOG](https://github.com/symkaphp/core/wiki/INSTALL_CHANGE_LOG)
 
 ## Начало работы с существующим бандлом.
@@ -82,6 +82,8 @@ symka_core:
 12. Находим файл .env в корне веб-приложения симфони и сохраняем его с именем .env.local 
 13. Смотрим на значение переменной APP_ENV оно должно быть dev, Находим переменную DATABASE_URL и указываем параметры своей локальной базы
 14. Если база еще не созана - запускаем команду
+
+15. [Добавляем поддержку фикстур](https://symfony.com/doc/master/bundles/DoctrineFixturesBundle/index.html) 
 
 ```console
 php bin/console doctrine:database:create
