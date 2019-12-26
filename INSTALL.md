@@ -1,4 +1,4 @@
-# INSTALL to v1.1.0 
+# INSTALL to v1.2.0 
 [INSTALL CHENGE_LOG](https://github.com/symkaphp/core/wiki/INSTALL_CHANGE_LOG)
 
 ## Начало работы с существующим бандлом.
