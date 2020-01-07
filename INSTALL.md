@@ -1,4 +1,4 @@
-# INSTALL to v1.4.1 
+# INSTALL to v1.5.1 
 [INSTALL CHENGE_LOG](https://github.com/symkaphp/core/wiki/INSTALL_CHANGE_LOG)
 
 ## Начало работы с существующим бандлом.
@@ -101,7 +101,16 @@ php bin/console doctrine:migrations:migrate
 
 15. [Добавляем поддержку фикстур](https://symfony.com/doc/master/bundles/DoctrineFixturesBundle/index.html) 
 
+***
 
+Этот бандл не содержит верстки. Верстка находится в каталогах [основного проекта](https://github.com/symkaphp/symka). Верстку можно использовать из него. Для этого, где-то в отдельной папке, создаем проект, если его не было:
+```console
+composer create-project symka/symka-build
+```
+или если проект уже существует
+```console
+composer update
+```
 
 Запускаем сервер
 
