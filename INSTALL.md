@@ -111,6 +111,7 @@ composer create-project symka/symka-build
 ```console
 composer update
 ```
+и скопировать папки public и templates
 
 Запускаем сервер
 
