@@ -85,17 +85,23 @@ symka_core:
 11. [Добавить и настроить бандл миграций доктрины](https://symfony.com/doc/master/bundles/DoctrineMigrationsBundle/index.html)
 
 12. Настраиваем окружение, если оно еще не настроено.
-13. Находим файл .env в корне веб-приложения симфони и сохраняем его с именем .env.local 
-14. Смотрим на значение переменной APP_ENV оно должно быть dev, Находим переменную DATABASE_URL и указываем параметры своей локальной базы
-15. Если база еще не созана - запускаем команду
+    Находим файл .env в корне веб-приложения симфони и сохраняем его с именем .env.local 
+   Смотрим на значение переменной APP_ENV оно должно быть dev, Находим переменную DATABASE_URL и указываем параметры своей локальной базы
+13. Если база еще не созана - запускаем команду
 
 ```console
 php bin/console doctrine:database:create
 ```
+14. Создаем и выполняем миграции
 
-16. [Добавляем поддержку фикстур](https://symfony.com/doc/master/bundles/DoctrineFixturesBundle/index.html) 
+```console
+php bin/console doctrine:migrations:diff
+php bin/console doctrine:migrations:migrate
+```
 
-17. [Добавляем поддержку форм](https://symfony.com/doc/4.0/forms.html#creating-form-classes)
+15. [Добавляем поддержку фикстур](https://symfony.com/doc/master/bundles/DoctrineFixturesBundle/index.html) 
+
+
 
 Запускаем сервер
 
