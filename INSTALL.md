@@ -62,7 +62,6 @@ return [
 composer require knplabs/knp-paginator-bundle
 ```
 
-```
 8.  Для того, чтобы работали наши шаблоны, устанавливаем бандл templating
 
 ```console
