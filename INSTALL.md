@@ -5,7 +5,7 @@
 1. Создаем веб-приложение symfony 4.4.* ([установка symfony](https://symfony.com/doc/4.4/setup.html))
 
 ```console
-symfony new --version=4.4 --full my-new-project`
+symfony new --version=4.4 --full my-new-project
 ```
 
 2. Переходим в папку проекта и создаем папку symka
