@@ -21,7 +21,7 @@ cd symka
 git clone git@github.com:symkaphp/core.git
 ```
 
-4. Добавляем бандл в автозагрузку
+4. Добавляем бандл в автозагрузку composer.json
 
 ```json
 ...
