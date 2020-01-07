@@ -1,4 +1,4 @@
-# INSTALL to v1.3.0 
+# INSTALL to v1.4.1 
 [INSTALL CHENGE_LOG](https://github.com/symkaphp/core/wiki/INSTALL_CHANGE_LOG)
 
 ## Начало работы с существующим бандлом.
@@ -56,13 +56,20 @@ return [
 ];
 
 ```
-7.  Для того, чтобы работали наши шаблоны, устанавливаем бандл templating
+7.  Ставим бандл [Knp Paginator](https://github.com/KnpLabs/KnpPaginatorBundle)
+
+```console
+composer require knplabs/knp-paginator-bundle
+```
+
+```
+8.  Для того, чтобы работали наши шаблоны, устанавливаем бандл templating
 
 ```console
 composer require symfony/templating
 ```
 
-8. Добавляем поддержку этого шаблонизатора в проект, редактируем файл config/packages/framework.yaml
+9. Добавляем поддержку этого шаблонизатора в проект, редактируем файл config/packages/framework.yaml
 
 ```yml
 framework:
@@ -70,26 +77,26 @@ framework:
   templating:
         engine: ['twig']
 ```
-9.  Добавляем роуты бандла. Создаем фаил config/routes/symka_core.yaml c таким содержимым:
+10.  Добавляем роуты бандла. Создаем фаил config/routes/symka_core.yaml c таким содержимым:
 
 ```yaml
 symka_core:
   resource: "@SymkaCoreBundle/Resource/config/routes/all.xml"
 ```
-10. [Добавить и настроить бандл миграций доктрины](https://symfony.com/doc/master/bundles/DoctrineMigrationsBundle/index.html)
+11. [Добавить и настроить бандл миграций доктрины](https://symfony.com/doc/master/bundles/DoctrineMigrationsBundle/index.html)
 
-11. Настраиваем окружение, если оно еще не настроено.
-12. Находим файл .env в корне веб-приложения симфони и сохраняем его с именем .env.local 
-13. Смотрим на значение переменной APP_ENV оно должно быть dev, Находим переменную DATABASE_URL и указываем параметры своей локальной базы
-14. Если база еще не созана - запускаем команду
+12. Настраиваем окружение, если оно еще не настроено.
+13. Находим файл .env в корне веб-приложения симфони и сохраняем его с именем .env.local 
+14. Смотрим на значение переменной APP_ENV оно должно быть dev, Находим переменную DATABASE_URL и указываем параметры своей локальной базы
+15. Если база еще не созана - запускаем команду
 
 ```console
 php bin/console doctrine:database:create
 ```
 
-15. [Добавляем поддержку фикстур](https://symfony.com/doc/master/bundles/DoctrineFixturesBundle/index.html) 
+16. [Добавляем поддержку фикстур](https://symfony.com/doc/master/bundles/DoctrineFixturesBundle/index.html) 
 
-16. [Добавляем поддержку форм](https://symfony.com/doc/4.0/forms.html#creating-form-classes)
+17. [Добавляем поддержку форм](https://symfony.com/doc/4.0/forms.html#creating-form-classes)
 
 Запускаем сервер
 
